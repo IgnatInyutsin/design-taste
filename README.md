@@ -76,7 +76,7 @@ Direct builds record `"selection": "direct"` and `"tournament": null` in `manife
 
 ## Quick start without an agent
 
-- **Play hosted:** open **https://ignatinyutsin.github.io/design-taste/** — add `?name=YourName` to prefill the name.
+- **Play hosted:** open **https://ignatinyutsin.github.io/design-taste/** (landing page → **Play the 32-style playoff**). Add `?name=YourName` to either the landing or `/site/` URL to prefill the name.
 - **Play locally:** `python3 tools/serve.py --name "Your Name"`, or `python3 -m http.server 8765` from this directory and open `http://127.0.0.1:8765/site/`.
 - **Build the skill manually:** see [Turn your winner into a skill](#turn-your-winner-into-a-skill).
 
@@ -218,7 +218,7 @@ Swiss/International Typographic, Bauhaus, De Stijl, Constructivism, Braun/Ulm, e
 Yes — MIT licence. Fork it, add your own style or a UI state, or help localise the site (see [`CONTRIBUTING.md`](CONTRIBUTING.md)). If it helped you find your style, a star helps other developers find it.
 
 **How do I enable GitHub Pages on my fork?**
-The included Pages workflow deploys `site/` + `research/` on every push to `main` if Pages is set to **GitHub Actions** in Settings → Pages. The root `index.html` redirects to the tournament. No build step is needed locally.
+The included Pages workflow deploys the landing page, tournament (`site/`), research and docs on every push to `main` if Pages is set to **GitHub Actions** in Settings → Pages. No local build step is needed; the workflow runs `npm run build` only to stage the static artifact (`out/`).
 
 ## Repository map
 
@@ -228,7 +228,7 @@ design-taste/
 ├── README.md
 ├── CONTRIBUTING.md
 ├── LICENSE
-├── index.html                  # redirects to site/ (GitHub Pages entry)
+├── index.html                  # SEO landing page linking to the tournament
 ├── package.json / pnpm-lock.yaml # only used by the GitHub Pages deploy workflow
 ├── robots.txt / sitemap.xml    # crawler hints for the hosted site
 ├── .github/workflows/          # deploy static site to GitHub Pages
