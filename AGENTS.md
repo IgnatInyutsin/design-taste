@@ -17,7 +17,7 @@ If the user asks you to "run the taste tournament", "help me pick a design", "ma
 
      This serves the repo root at `http://127.0.0.1:8765/site/?name=...` and opens the browser unless `--no-browser` is passed. Requires only Python 3.10+ (stdlib).
    - If port 8765 is busy, pass `--port 8766` (or another free port).
-   - If the user is on a remote/cloud machine, either expose/forward that local port, or use a live hosted copy (if the repo's GitHub Pages / fork deployment is available) with `?name=<urlencoded name>` appended. Do not assume Pages is live on a freshly created repo; check the repo homepage or ask the user. `tools/serve.py` is the reliable path.
+   - If the user is on a remote/cloud machine, either expose/forward that local port, or use the hosted copy: `https://ignatinyutsin.github.io/design-taste/` (landing page → **Play the 32-style playoff**; direct tournament at `/site/?name=<urlencoded name>`). If Pages is temporarily unavailable or still building after a push, fall back to the local server — do not assume a newly created fork's Pages site is live without checking it.
    - Do **not** pick a winner for the user. The tournament is the user's taste, not yours.
 
 3. **Brief the user on controls.**
