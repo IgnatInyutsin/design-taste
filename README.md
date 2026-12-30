@@ -6,6 +6,8 @@ design-taste is a free, open-source design taste test and design-system generato
 
 Every style has a desktop screen (1280×840) and a mobile screen (390×844): Swiss typography, Bauhaus, De Stijl, Constructivism, Braun/Ulm, editorial, Japanese minimalism, Wabi-sabi, web brutalism, neo-brutalism, terminal, pixel art, vaporwave, Frutiger Aero, skeuomorphism, neumorphism, glassmorphism, Bloomberg-style data terminal, Material 3, Apple HIG, Windows 95, IBM Carbon, GOV.UK, Linear-style dark UI, Memphis, Risograph, broadsheet, blueprint, cyberpunk, pop-art comic, Art Deco and Claymorphism.
 
+![design-taste tournament: Swiss typography vs Claymorphism, with mobile and desktop previews](docs/screenshot.png)
+
 ## Run locally — without an agent
 
 Requirements: Python 3.10+ and a modern browser. No npm, pip packages or build step.
@@ -83,6 +85,8 @@ If you prefer a known style, tell the agent: *"Build the design-taste skill for 
 30. Comic book / pop art
 31. Art Deco
 32. Claymorphism
+
+![Eight of the 32 styles: Swiss, neo-brutalism, vaporwave, glassmorphism, Windows 95, broadsheet, cyberpunk, claymorphism](docs/styles-gallery.jpg)
 
 Research with primary sources, confidence notes and appendices: [`research/design-styles.md`](research/design-styles.md).
 
