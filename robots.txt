@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ignatinyutsin.github.io/design-taste/sitemap.xml

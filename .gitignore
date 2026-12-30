@@ -2,18 +2,10 @@
 results/*
 !results/.gitkeep
 
-# Generated skill output — build locally or commit dist/ only if you choose to share a result.
+# Generated skill output (build locally; see README).
 dist/
-_site/
-out/
 
-# Python
+# Python / OS
 __pycache__/
 *.pyc
-
-# OS / editors
 .DS_Store
-Thumbs.db
-*.swp
-.idea/
-.vscode/
